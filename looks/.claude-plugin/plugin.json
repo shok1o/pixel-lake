@@ -1,0 +1,14 @@
+{
+  "name": "looks",
+  "version": "0.7.0",
+  "description": "Three looks for Claude, switched with /look: pixels, garden and neon. The pixel lake lives: hours, seasons, feasts, meters and a cat.",
+  "author": {
+    "name": "shok1o",
+    "url": "https://github.com/shok1o"
+  },
+  "homepage": "https://github.com/shok1o/pixel-lake",
+  "repository": "https://github.com/shok1o/pixel-lake",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.svg",
+  "types": "./types/index.d.ts"
+}

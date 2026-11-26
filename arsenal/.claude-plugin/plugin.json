@@ -1,0 +1,14 @@
+{
+  "name": "arsenal",
+  "version": "0.2.1",
+  "description": "A rack of your skills: each an item with a level that grows as it is used, told in plain words; a new skill comes to it by itself. /arsenal",
+  "author": {
+    "name": "shok1o",
+    "url": "https://github.com/shok1o"
+  },
+  "homepage": "https://github.com/shok1o/pixel-lake",
+  "repository": "https://github.com/shok1o/pixel-lake",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.svg",
+  "types": "./types/index.d.ts"
+}

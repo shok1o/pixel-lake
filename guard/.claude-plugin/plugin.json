@@ -1,0 +1,13 @@
+{
+  "name": "guard",
+  "version": "0.1.1",
+  "description": "Asks before Claude runs a command that deletes, overwrites or cannot be undone. /guard",
+  "author": {
+    "name": "shok1o",
+    "url": "https://github.com/shok1o"
+  },
+  "homepage": "https://github.com/shok1o/pixel-lake",
+  "repository": "https://github.com/shok1o/pixel-lake",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.svg"
+}

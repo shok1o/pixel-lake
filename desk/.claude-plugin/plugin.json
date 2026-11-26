@@ -1,0 +1,14 @@
+{
+  "name": "desk",
+  "version": "0.2.1",
+  "description": "A side panel with tasks, notes and a focus timer, kept across sessions. /desk",
+  "author": {
+    "name": "shok1o",
+    "url": "https://github.com/shok1o"
+  },
+  "homepage": "https://github.com/shok1o/pixel-lake",
+  "repository": "https://github.com/shok1o/pixel-lake",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.svg",
+  "types": "./types/index.d.ts"
+}
